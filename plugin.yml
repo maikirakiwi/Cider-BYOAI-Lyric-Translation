@@ -1,0 +1,9 @@
+identifier: cider-byoai-lyric-translation
+name: BYOAI Lyric Translation
+description: Translate Cider lyrics with your own Chat Completions endpoint.
+version: "0.1.4"
+author: maikiwi
+repo: https://github.com/maikirakiwi/Cider-BYOAI-Lyric-Translation
+entry:
+  plugin.js:
+    type: main
